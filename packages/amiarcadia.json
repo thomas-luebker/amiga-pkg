@@ -5,8 +5,8 @@
       "http://us.aminet.net/misc/emu/AmiArcadia.lha",
       "http://se.aminet.net/misc/emu/AmiArcadia.lha"
     ],
-    "sha256": "ae13b6352e66b994244ad2aba804991b6be4ae4ea7d3dfd30119636c4e4e6254",
-    "sizeBytes": 10983239,
+    "sha256": "2e2718e19a90645bf5b6849aaf25e1c717c60cbaf868f76d1035615970bd1e77",
+    "sizeBytes": 10996839,
     "url": "http://aminet.net/misc/emu/AmiArcadia.lha"
   },
   "category": "Emulation",
@@ -22,5 +22,5 @@
     "minKS": "3.2"
   },
   "tier": "A",
-  "version": "36.82"
+  "version": "37.0"
 }
