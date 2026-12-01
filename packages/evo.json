@@ -5,8 +5,8 @@
       "http://us.aminet.net/dev/e/evo.lha",
       "http://se.aminet.net/dev/e/evo.lha"
     ],
-    "sha256": "a7ebb0b8de6261d63e9416f9a385ee1973a67a84228a1370b4ad6dcd4fe21230",
-    "sizeBytes": 703734,
+    "sha256": "e46a929e2369c886316ffeb7b9a062d8cbe1041a62114cf194fbe21eaf056fdc",
+    "sizeBytes": 712368,
     "url": "http://aminet.net/dev/e/evo.lha"
   },
   "category": "Development",
@@ -21,5 +21,5 @@
     "minKS": "2.0"
   },
   "tier": "A",
-  "version": "3.9.4"
+  "version": "3.10.0"
 }
