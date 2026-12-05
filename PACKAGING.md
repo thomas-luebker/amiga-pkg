@@ -75,7 +75,7 @@ what each key *means* and when to use it.
 | `id` | yes | Unique, lower-case `[a-z0-9._-]`, starts with a letter/digit. This is what users type: `amipkg install <id>`. Never change it after merging — it keys the receipts on every user's machine. |
 | `name` | yes | Display name shown in the GUIs ("YAM", not "yam"). |
 | `version` | — | Display version, e.g. `"2.9p1"`. Use `"-"` when upstream has no usable version. Bumping it is what makes `amipkg check` offer the update. |
-| `sortVersion` | — | Only when `version` doesn't compare naturally (e.g. `"1.10"` vs `"1.9"` — amipkg compares dotted numbers correctly, but suffixes like `p1`/`beta` may need help). |
+| `sortVersion` | — | Only when `version` doesn't compare naturally. amipkg compares numbers as numbers (`1.10` > `1.9`), takes a trailing letter as a newer bugfix (`2.6b` > `2.6`), and since 0.7.12 sorts a pre-release marker followed by a number *before* the release (`1.0b2` < `1.0rc1` < `1.0`; markers `a`, `alpha`, `b`, `beta`, `pre`, `rc`). Anything else, such as `p1`, dates or words, may need a `sortVersion`. |
 | `description` | — | ONE line, plain ASCII (it renders on a 640-pixel Workbench). Say what the program *is*, not marketing. |
 | `category` | — | Groups the GUI's category filter. Use an existing one: `Utilities`, `Games`, `Internet`, `Network`, `Audio`, `Graphics`, `Text`, `Development`, `Emulation`, `Libraries`, `System`. |
 | `added` | — | `YYYY-MM-DD` repo-added date; drives the "Newest" sort in the GUIs. `amigapkg.py add` stamps it — don't backdate. |
@@ -133,6 +133,17 @@ user's install dir (`SYS:Programs` by default, user-configurable via
 `amipkg dir`, per-package overrides included). Only write a recipe when the
 generic result is wrong (files must land in `C:`/`Libs:`/`Devs:`, a boot
 script needs a line, etc.).
+
+How the generic install places an archive:
+
+| Archive top level | Lands as |
+|---|---|
+| `App/` only | `SYS:Programs/App/` |
+| `App/` + `App.info` (+ `App.readme`, `App.guide` …) | `SYS:Programs/App/` with its icon and docs beside it (**0.7.12+**; older clients nest it one level deeper, in `SYS:Programs/<id>/App/`) |
+| anything else (loose files, two drawers, a `ReadMe`) | `SYS:Programs/<id>/…`, wrapped in a drawer named after the package |
+
+So the usual Aminet layout needs no recipe any more. Add one only if the
+package must also install correctly on clients older than 0.7.12.
 
 ```json
 "recipe": {
