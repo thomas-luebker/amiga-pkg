@@ -650,12 +650,12 @@
       "added" : "2026-07-24",
       "archive" : {
         "mirrors" : [
-          "https://juen.in/repo/amelinium/1.9.4/Amelinium.lha",
+          "https://juen.in/repo/amelinium/1.9.5/Amelinium.lha",
           "http://aminet.net/comm/www/Amelinium.lha"
         ],
-        "sha256" : "f981ed30301f9b98745c372816061c29980e7765b8fda005be1f48e8594abdaa",
-        "sizeBytes" : 55119573,
-        "url" : "http://juen.in/repo/amelinium/1.9.4/Amelinium.lha"
+        "sha256" : "5ef465cd1b674b5ba99922bdecaf373776340c7ed9a7bda3151ad9cc945c7478",
+        "sizeBytes" : 56251466,
+        "url" : "http://juen.in/repo/amelinium/1.9.5/Amelinium.lha"
       },
       "category" : "Internet",
       "conflicts" : [
@@ -677,7 +677,7 @@
         "network" : true
       },
       "tier" : "A",
-      "version" : "1.9.4"
+      "version" : "1.9.5"
     },
     {
       "added" : "2026-08-09",
@@ -1329,9 +1329,9 @@
         "mirrors" : [
           "http://amiga-imager.org/packages/amipkg-client.lha"
         ],
-        "sha256" : "a73057e14a9d9bc8b2b87c4fff380111bb34d838d61b1efc76b354719413334a",
-        "sizeBytes" : 357725,
-        "url" : "https://github.com/thomas-luebker/amiga-pkg/releases/download/v0.7.11/amipkg-client.lha"
+        "sha256" : "99537dd649fd4ca693a292afa0e570c9f6d06d5aad5e06b343ed2e66bc0d1c6f",
+        "sizeBytes" : 359213,
+        "url" : "https://github.com/thomas-luebker/amiga-pkg/releases/download/v0.7.12/amipkg-client.lha"
       },
       "category" : "System",
       "conflicts" : [
@@ -1388,7 +1388,7 @@
         "network" : true
       },
       "tier" : "A",
-      "version" : "0.7.11"
+      "version" : "0.7.12"
     },
     {
       "added" : "2026-07-27",
