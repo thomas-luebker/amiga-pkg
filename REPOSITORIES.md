@@ -13,12 +13,25 @@ them — and so developers shipping their own software have somewhere to point a
 | Name | id | URL | Public key | Maintained by |
 |---|---|---|---|---|
 | AMIGAworld | `AMIGAworld` | `https://www.amigaworld.de/software/amipkg` | *pending — see note* | djbase |
+| Hangar | `hangar` | `http://hangar.freemem.space/repo/amipkg` | `FsgW3kNrk+aTBtdyCcRSJMqUkA931TNd6A+7DaSQoxI=` | Francisco (FreeMEM) |
 
 **AMIGAworld** — the Fallout 1 & 2 ports and the Lumi tools (LumiFTP, LumiPass,
 LumiReg, LumiWeather), maintained by their author.
 *Listing pending: the published catalog does not verify against the key we were
 given, so no key is printed here yet. Publishing a key that fails verification
 would hand every user a signature warning.*
+
+**Hangar** — hand-picked stable releases from FreeMEM's own channel: Hangar
+itself, amisnip, forja, hdpart and lupa. Each is a single drawer with
+dependencies only on this catalog or Hangar's own (forja needs `mui38`). Its
+programs are not republished here, and it does not republish ours. The key is
+also published at `http://hangar.freemem.space/repo/amipkg/clave.pub`; the
+catalog verified against it on 2026-12-04.
+
+```
+amipkg repo add hangar http://hangar.freemem.space/repo/amipkg FsgW3kNrk+aTBtdyCcRSJMqUkA931TNd6A+7DaSQoxI=
+amipkg update
+```
 
 ---
 
