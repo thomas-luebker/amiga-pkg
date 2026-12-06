@@ -650,12 +650,12 @@
       "added" : "2026-07-24",
       "archive" : {
         "mirrors" : [
-          "https://juen.in/repo/amelinium/1.9.5/Amelinium.lha",
+          "https://juen.in/repo/amelinium/1.9.6/Amelinium.lha",
           "http://aminet.net/comm/www/Amelinium.lha"
         ],
-        "sha256" : "5ef465cd1b674b5ba99922bdecaf373776340c7ed9a7bda3151ad9cc945c7478",
-        "sizeBytes" : 56251466,
-        "url" : "http://juen.in/repo/amelinium/1.9.5/Amelinium.lha"
+        "sha256" : "a9fb503cfbadb77335c07afa10f779841c9d12b2c6d4f94c7614633c9d6df3d0",
+        "sizeBytes" : 60536033,
+        "url" : "http://juen.in/repo/amelinium/1.9.6/Amelinium.lha"
       },
       "category" : "Internet",
       "conflicts" : [
@@ -677,7 +677,7 @@
         "network" : true
       },
       "tier" : "A",
-      "version" : "1.9.5"
+      "version" : "1.9.6"
     },
     {
       "added" : "2026-08-09",
@@ -751,9 +751,9 @@
         "mirrors" : [
 
         ],
-        "sha256" : "bb6c891b25c6d2e14a55b2246af90712723b23afb3f84702a468100f1fb582c5",
-        "sizeBytes" : 217183,
-        "url" : "https://github.com/thomas-luebker/amimcp/releases/download/v0.16.0/amiagent-0.16.0.lha"
+        "sha256" : "598bb80765f288696beabfe3216747021c9ca004f3b8eb4e1bdd82e25dece985",
+        "sizeBytes" : 231695,
+        "url" : "https://github.com/thomas-luebker/amimcp/releases/download/v0.17.0/amiagent-0.17.0.lha"
       },
       "category" : "Utilities",
       "conflicts" : [
@@ -762,7 +762,7 @@
       "deps" : [
 
       ],
-      "description" : "Remote agent that lets an AI assistant run commands, move files, capture the screen, drive mouse/keyboard, script ARexx, and optionally speak TLS; a local AMIAGENT ARexx port for your own tooling, from 0.13 it starts from its icon with the token set in the icon's tool types, and from 0.14 it can image a disk over the network (read-only), and from 0.16 it takes uploads of any size in checksummed pieces",
+      "description" : "Remote agent that lets an AI assistant run commands, move files, capture the screen, drive mouse/keyboard, script ARexx, and optionally speak TLS; a local AMIAGENT ARexx port for your own tooling, from 0.13 it starts from its icon with the token set in the icon's tool types, and from 0.14 it can image a disk over the network (read-only), from 0.16 it takes uploads of any size in checksummed pieces, and from 0.17 several clients take turns with leases and priorities, it is a commodity you can pause from Exchange, and HAM screenshots work",
       "id" : "amiagent",
       "name" : "amiagent",
       "provides" : [
@@ -838,7 +838,7 @@
         "network" : true
       },
       "tier" : "A",
-      "version" : "0.16.0"
+      "version" : "0.17.0"
     },
     {
       "added" : "2026-07-24",
@@ -7378,8 +7378,8 @@
           "http://us.aminet.net/dev/misc/REDPILLGameCreator.lha",
           "http://se.aminet.net/dev/misc/REDPILLGameCreator.lha"
         ],
-        "sha256" : "e7ecc053a2df20394c31fb2cd613cc5fabf7e5ff0d4431e086db7e897f453f2b",
-        "sizeBytes" : 12790800,
+        "sha256" : "8b0073c37fbf85477c047d1685292e4d545de09915006b700fce06ed9e6d89a4",
+        "sizeBytes" : 11902801,
         "url" : "http://aminet.net/dev/misc/REDPILLGameCreator.lha"
       },
       "category" : "Development",
@@ -7402,7 +7402,7 @@
         "minKS" : "3.0"
       },
       "tier" : "A",
-      "version" : "0.9.77"
+      "version" : "0.9.78"
     },
     {
       "added" : "2026-07-27",

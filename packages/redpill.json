@@ -5,8 +5,8 @@
       "http://us.aminet.net/dev/misc/REDPILLGameCreator.lha",
       "http://se.aminet.net/dev/misc/REDPILLGameCreator.lha"
     ],
-    "sha256": "e7ecc053a2df20394c31fb2cd613cc5fabf7e5ff0d4431e086db7e897f453f2b",
-    "sizeBytes": 12790800,
+    "sha256": "8b0073c37fbf85477c047d1685292e4d545de09915006b700fce06ed9e6d89a4",
+    "sizeBytes": 11902801,
     "url": "http://aminet.net/dev/misc/REDPILLGameCreator.lha"
   },
   "category": "Development",
@@ -21,5 +21,5 @@
     "minKS": "3.0"
   },
   "tier": "A",
-  "version": "0.9.77"
+  "version": "0.9.78"
 }
