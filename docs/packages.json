@@ -650,12 +650,12 @@
       "added" : "2026-07-24",
       "archive" : {
         "mirrors" : [
-          "https://juen.in/repo/amelinium/2.0.0/Amelinium.lha",
+          "https://juen.in/repo/amelinium/2.0.1/Amelinium.lha",
           "http://aminet.net/comm/www/Amelinium.lha"
         ],
-        "sha256" : "0cbe225d6c65410a218c4d864c2c0439b64f1bb88c7d2e1c62eb2f40978c5486",
-        "sizeBytes" : 66361682,
-        "url" : "http://juen.in/repo/amelinium/2.0.0/Amelinium.lha"
+        "sha256" : "72fc0142e4d10bf15ca35949cd21f98e3f2ce3881f79399dd6e7643d71dbebfa",
+        "sizeBytes" : 67383758,
+        "url" : "http://juen.in/repo/amelinium/2.0.1/Amelinium.lha"
       },
       "category" : "Internet",
       "conflicts" : [
@@ -677,7 +677,7 @@
         "network" : true
       },
       "tier" : "A",
-      "version" : "2.0.0"
+      "version" : "2.0.1"
     },
     {
       "added" : "2026-08-09",
@@ -847,8 +847,8 @@
           "http://us.aminet.net/misc/emu/AmiArcadia.lha",
           "http://se.aminet.net/misc/emu/AmiArcadia.lha"
         ],
-        "sha256" : "8605a43bbceeda98a27da3971301715585f60a1f7ce608cd179251ba84b8ae72",
-        "sizeBytes" : 11008636,
+        "sha256" : "58d13807827ab73a32665e209145b5d775a27826ff5f6f52da0ab5cfeb07fc96",
+        "sizeBytes" : 11065335,
         "url" : "http://aminet.net/misc/emu/AmiArcadia.lha"
       },
       "category" : "Emulation",
@@ -872,7 +872,7 @@
         "minKS" : "3.2"
       },
       "tier" : "A",
-      "version" : "37.1"
+      "version" : "37.11"
     },
     {
       "added" : "2026-07-24",
@@ -3437,8 +3437,8 @@
         "mirrors" : [
           "https://www.amigaworld.de/software/fallout1/Fallout-CE.lha"
         ],
-        "sha256" : "6dff9007b1ce7ceb54016d68e265cbebfb3e68a74b4b57ed6f3714170363ad83",
-        "sizeBytes" : 844098,
+        "sha256" : "f27eee2d1b1028a3f2a54a5e550a3daeea54e125157bda28b4962ae9ae0ce354",
+        "sizeBytes" : 799660,
         "url" : "http://www.amigaworld.de/software/fallout1/Fallout-CE.lha"
       },
       "category" : "Games",
@@ -3472,8 +3472,8 @@
         "mirrors" : [
           "https://www.amigaworld.de/software/fallout2/Fallout2-CE.lha"
         ],
-        "sha256" : "abf84da5e0dd4ce4912b0589071e2f5b223b3db8589e9353a537053162aee9ba",
-        "sizeBytes" : 1290252,
+        "sha256" : "7154c2b7e191448ad9bfe6be11d02bef03098c07395192bb5610970e8a907b1c",
+        "sizeBytes" : 1181950,
         "url" : "http://www.amigaworld.de/software/fallout2/Fallout2-CE.lha"
       },
       "category" : "Games",
