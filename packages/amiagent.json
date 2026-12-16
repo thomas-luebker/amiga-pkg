@@ -2,9 +2,9 @@
   "added": "2026-08-01",
   "archive": {
     "mirrors": [],
-    "sha256": "598bb80765f288696beabfe3216747021c9ca004f3b8eb4e1bdd82e25dece985",
-    "sizeBytes": 231695,
-    "url": "https://github.com/thomas-luebker/amimcp/releases/download/v0.17.0/amiagent-0.17.0.lha"
+    "sha256": "9d8d6e15b4b87a8d5b0d0d60727f92ff21a473c62c71b2b7de9ba1aeaece89cd",
+    "sizeBytes": 232033,
+    "url": "https://github.com/thomas-luebker/amimcp/releases/download/v0.17.1/amiagent-0.17.1.lha"
   },
   "category": "Utilities",
   "conflicts": [],
@@ -81,5 +81,5 @@
     "network": true
   },
   "tier": "A",
-  "version": "0.17.0"
+  "version": "0.17.1"
 }
