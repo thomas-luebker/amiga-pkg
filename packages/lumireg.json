@@ -2,9 +2,9 @@
   "added": "2026-07-26",
   "archive": {
     "mirrors": [],
-    "sha256": "5bfa09f0cf0c6176faf58803cab9746de5772a2ba33bf493962b4fda06021f67",
-    "sizeBytes": 77850,
-    "url": "https://www.amigaworld.de/software/lumireg/LumiReg_1.1.lha"
+    "sha256": "d8f63ead22c0deaaaddfa1dffba6ab2eaad6989d1581224cda693e46d0b0d248",
+    "sizeBytes": 108725,
+    "url": "https://www.amigaworld.de/software/lumireg/LumiReg.lha"
   },
   "category": "Network",
   "conflicts": [],
@@ -18,7 +18,7 @@
     "drawer-icon-v1"
   ],
   "tier": "A",
-  "version": "-",
+  "version": "1.6",
   "recipe": {
     "ops": [
       {

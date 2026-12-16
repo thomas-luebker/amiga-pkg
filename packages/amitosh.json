@@ -1,0 +1,42 @@
+{
+  "added": "2026-12-16",
+  "archive": {
+    "mirrors": [],
+    "sha256": "01121f17492d50b29e54757416fe92ea3c539f688445eb4e180007c2bb7e3f91",
+    "sizeBytes": 1358202,
+    "url": "https://github.com/thomas-luebker/amitosh/releases/download/v0.2.4/Amitosh-0.2.4-preview.lha"
+  },
+  "category": "Utilities",
+  "conflicts": [],
+  "deps": [],
+  "description": "Runs Mac OS 7.5 to 8.1 natively on the Amiga's CPU, in a window or on its own screen. Needs a 68020 or better and your own Mac ROM and Mac OS disk image; neither is included. Preview software. [download needs AmiSSL - https host]",
+  "id": "amitosh",
+  "name": "Amitosh",
+  "provides": [],
+  "recipe": {
+    "ops": [
+      {
+        "dest": "Programs/Amitosh",
+        "op": "copyTree",
+        "src": "Amitosh"
+      },
+      {
+        "dest": "Programs/Amitosh.info",
+        "op": "drawerIcon",
+        "src": "Amitosh.info"
+      }
+    ],
+    "recipeSchema": 1
+  },
+  "requiredCapabilities": [
+    "copy-tree-v1",
+    "drawer-icon-v1"
+  ],
+  "requirements": {
+    "architecture": "m68k-amigaos",
+    "minCPU": "68020",
+    "minKS": "3.0"
+  },
+  "tier": "A",
+  "version": "0.2.4"
+}
