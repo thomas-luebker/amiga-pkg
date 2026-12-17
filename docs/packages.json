@@ -650,12 +650,12 @@
       "added" : "2026-07-24",
       "archive" : {
         "mirrors" : [
-          "https://juen.in/repo/amelinium/2.0.2/Amelinium.lha",
+          "https://juen.in/repo/amelinium/2.0.3/Amelinium.lha",
           "http://aminet.net/comm/www/Amelinium.lha"
         ],
-        "sha256" : "379e8f1fb9b61e0faae6fb735d5a37f0876a80c88863be7fdd502638c680670d",
-        "sizeBytes" : 68189759,
-        "url" : "http://juen.in/repo/amelinium/2.0.2/Amelinium.lha"
+        "sha256" : "37acbfbd03414de82f0b9da8b2684aa61e1d70244424d59d6cbdd3f93d921870",
+        "sizeBytes" : 68454311,
+        "url" : "http://juen.in/repo/amelinium/2.0.3/Amelinium.lha"
       },
       "category" : "Internet",
       "conflicts" : [
@@ -677,7 +677,7 @@
         "network" : true
       },
       "tier" : "A",
-      "version" : "2.0.2"
+      "version" : "2.0.3"
     },
     {
       "added" : "2026-08-09",
