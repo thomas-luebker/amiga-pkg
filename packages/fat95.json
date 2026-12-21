@@ -2,12 +2,12 @@
   "added": "2026-07-27",
   "archive": {
     "mirrors": [
-      "http://us.aminet.net/disk/misc/fat95.v20261201.lha",
-      "http://se.aminet.net/disk/misc/fat95.v20261201.lha"
+      "http://us.aminet.net/disk/misc/fat95.v20261218.lha",
+      "http://se.aminet.net/disk/misc/fat95.v20261218.lha"
     ],
-    "sha256": "b0cb3b680920414b77f64b79892a4419822a4e8f31b7c2b444c1fbbcbaecd58d",
-    "sizeBytes": 367305,
-    "url": "http://aminet.net/disk/misc/fat95.v20261201.lha"
+    "sha256": "c989a2b47c32e7a6e4920d66601fa97a324571506e49ba150fbc83f61ed13cbe",
+    "sizeBytes": 369115,
+    "url": "http://aminet.net/disk/misc/fat95.v20261218.lha"
   },
   "category": "System",
   "conflicts": [],
@@ -21,5 +21,5 @@
     "minKS": "2.04"
   },
   "tier": "A",
-  "version": "20261201"
+  "version": "20261218"
 }
