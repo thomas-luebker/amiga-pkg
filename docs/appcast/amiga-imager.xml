@@ -6,14 +6,14 @@
     <description>Updates for Amiga Imager.</description>
     <language>en</language>
     <item>
-      <title>Version 1.0 beta</title>
-      <pubDate>Sat, 07 Nov 2026 14:00:26 +0000</pubDate>
-      <sparkle:releaseNotesLink>https://amiga-imager.com/release-notes-v1.0b1/</sparkle:releaseNotesLink>
-      <sparkle:releaseNotesLink xml:lang="de">https://amiga-imager.de/release-notes-v1.0b1/</sparkle:releaseNotesLink>
-      <sparkle:version>261107</sparkle:version>
-      <sparkle:shortVersionString>1.0 beta</sparkle:shortVersionString>
+      <title>Version 1.0 beta 3</title>
+      <pubDate>Tue, 22 Dec 2026 22:50:23 +0000</pubDate>
+      <sparkle:releaseNotesLink>https://amiga-imager.com/release-notes-v1.0b3/</sparkle:releaseNotesLink>
+      <sparkle:releaseNotesLink xml:lang="de">https://amiga-imager.de/release-notes-v1.0b3/</sparkle:releaseNotesLink>
+      <sparkle:version>261222</sparkle:version>
+      <sparkle:shortVersionString>1.0 beta 3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://amiga-imager.com/Amiga-Imager-v1.0b1.zip" type="application/octet-stream" sparkle:edSignature="taSho58wrKqXm8BLGgP0mjJhbv5RVlRwUoAf9WmyMTgiU7+iosFz7SSmU1Xay1XKZdtqz1ggBYcGhGy9pzgeCQ==" length="17099446" />
+      <enclosure url="https://amiga-imager.com/Amiga-Imager-v1.0b3.zip" type="application/octet-stream" sparkle:edSignature="y3AERKt/xPdGSsrNhtHTctewTIcY9Xu/lvSmSW9yrvgE2tNdY4gcLAvLCa6iMQb2m9rKXQZkkpNuSoRaBjURAg==" length="17387280" />
     </item>
   </channel>
 </rss>
