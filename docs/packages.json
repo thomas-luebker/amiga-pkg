@@ -650,12 +650,12 @@
       "added" : "2026-07-24",
       "archive" : {
         "mirrors" : [
-          "https://juen.in/repo/amelinium/2.0.5/Amelinium.lha",
+          "https://juen.in/repo/amelinium/2.0.8/Amelinium.lha",
           "http://aminet.net/comm/www/Amelinium.lha"
         ],
-        "sha256" : "0a478fd171ff672cbcab9fa3f2ae0b639b97130eff738f7660c0fbffef6190c1",
-        "sizeBytes" : 72502753,
-        "url" : "http://juen.in/repo/amelinium/2.0.5/Amelinium.lha"
+        "sha256" : "0742e3b2087933d4c11e44ccc228147d56666cd84b84e012fdb2192df127a6b4",
+        "sizeBytes" : 75104702,
+        "url" : "http://juen.in/repo/amelinium/2.0.8/Amelinium.lha"
       },
       "category" : "Internet",
       "conflicts" : [
@@ -677,7 +677,7 @@
         "network" : true
       },
       "tier" : "A",
-      "version" : "2.0.5"
+      "version" : "2.0.8"
     },
     {
       "added" : "2026-08-09",
@@ -908,12 +908,12 @@
       "added" : "2026-07-27",
       "archive" : {
         "mirrors" : [
-          "http://us.aminet.net/dev/blitz/AmiBlitz3.11.lha",
-          "http://se.aminet.net/dev/blitz/AmiBlitz3.11.lha"
+          "http://us.aminet.net/dev/blitz/AmiBlitz3_Cheat_Sheet.lha",
+          "http://se.aminet.net/dev/blitz/AmiBlitz3_Cheat_Sheet.lha"
         ],
-        "sha256" : "46c9e397d815804520988b82c017ab8cbbcc2bb809b90768ce81085d3af492ca",
-        "sizeBytes" : 11525603,
-        "url" : "http://aminet.net/dev/blitz/AmiBlitz3.11.lha"
+        "sha256" : "f881e8c92f11530055bc35dff103b08d31550cd40b95be0cf2a47388273e1766",
+        "sizeBytes" : 130192,
+        "url" : "http://aminet.net/dev/blitz/AmiBlitz3_Cheat_Sheet.lha"
       },
       "category" : "Development",
       "conflicts" : [
@@ -936,7 +936,7 @@
         "minKS" : "3.0"
       },
       "tier" : "A",
-      "version" : "3.11"
+      "version" : "1.1"
     },
     {
       "added" : "2026-07-24",
@@ -1552,6 +1552,45 @@
       },
       "tier" : "A",
       "version" : "0.64"
+    },
+    {
+      "archive" : {
+        "mirrors" : [
+
+        ],
+        "url" : "https://github.com/thomas-luebker/amitosh/releases/download/v0.2.4/Amitosh-0.2.4-preview.lha"
+      },
+      "category" : "Utilities",
+      "conflicts" : [
+
+      ],
+      "deps" : [
+
+      ],
+      "description" : "Runs Mac OS 7.5 to 8.1 natively on the Amiga's CPU, in a window or on its own screen. Needs a 68020 or better and your own Mac ROM and Mac OS disk image; neither is included. Preview software.",
+      "id" : "amitosh",
+      "install" : {
+        "alternateMD5" : [
+
+        ],
+        "directURL" : "https://github.com/thomas-luebker/amitosh/releases/download/v0.2.4/Amitosh-0.2.4-preview.lha",
+        "md5" : "de436018f06f0ad4943d6c3d2422a9f6",
+        "sourceType" : "direct",
+        "userDefined" : false,
+        "userVisible" : true
+      },
+      "name" : "Amitosh (preview)",
+      "provides" : [
+
+      ],
+      "requiredCapabilities" : [
+        "host-builtin-v1"
+      ],
+      "requirements" : {
+        "minCPU" : "68020"
+      },
+      "tier" : "B",
+      "version" : "0.2.4"
     },
     {
       "added" : "2026-07-24",
@@ -5280,6 +5319,633 @@
       "version" : "1.3"
     },
     {
+      "archive" : {
+        "mirrors" : [
+
+        ],
+        "url" : "https://www.amigaworld.de/software/lumiamp/LumiAMP.lha"
+      },
+      "category" : "Multimedia",
+      "conflicts" : [
+
+      ],
+      "deps" : [
+        {
+          "id" : "mui38"
+        },
+        {
+          "id" : "nlist.mcc"
+        },
+        {
+          "id" : "mpega"
+        }
+      ],
+      "description" : "Music player for MP3, internet radio and (with their libraries) AAC, FLAC, Ogg, Opus and tracker modules; AHI, Paula or ARNE output",
+      "id" : "lumiamp",
+      "install" : {
+        "alternateMD5" : [
+
+        ],
+        "directURL" : "https://www.amigaworld.de/software/lumiamp/LumiAMP.lha",
+        "md5" : "5d29f00d35a8f17d3e59b3ec727b2848",
+        "sourceType" : "direct",
+        "userDefined" : false,
+        "userVisible" : true
+      },
+      "name" : "LumiAMP",
+      "provides" : [
+
+      ],
+      "recipe" : {
+        "ops" : [
+          {
+            "dest" : "Programs/LumiAMP",
+            "op" : "copyTree",
+            "src" : "LumiAMP"
+          },
+          {
+            "dest" : "Programs/LumiAMP.info",
+            "op" : "drawerIcon",
+            "src" : "LumiAMP.info"
+          }
+        ],
+        "recipeSchema" : 1
+      },
+      "requiredCapabilities" : [
+        "copy-tree-v1",
+        "drawer-icon-v1"
+      ],
+      "requirements" : {
+        "minCPU" : "68020"
+      },
+      "tier" : "A",
+      "version" : "0.6"
+    },
+    {
+      "archive" : {
+        "mirrors" : [
+
+        ],
+        "url" : "https://www.amigaworld.de/software/lumidt/LumiDTPrefs.lha"
+      },
+      "category" : "Datatypes",
+      "conflicts" : [
+
+      ],
+      "deps" : [
+        {
+          "id" : "mui38"
+        },
+        {
+          "id" : "nlist.mcc"
+        },
+        {
+          "id" : "lumidt-bmp"
+        },
+        {
+          "id" : "lumidt-gif"
+        },
+        {
+          "id" : "lumidt-ilbm"
+        },
+        {
+          "id" : "lumidt-jpeg"
+        },
+        {
+          "id" : "lumidt-jxl"
+        },
+        {
+          "id" : "lumidt-pcx"
+        },
+        {
+          "id" : "lumidt-png"
+        },
+        {
+          "id" : "lumidt-psd"
+        },
+        {
+          "id" : "lumidt-svg"
+        },
+        {
+          "id" : "lumidt-tga"
+        },
+        {
+          "id" : "lumidt-tiff"
+        },
+        {
+          "id" : "lumidt-webp"
+        }
+      ],
+      "description" : "Twelve fast picture datatypes (BMP, GIF, ILBM, JPEG, JPEG XL, PCX, PNG, PSD, SVG, TGA, TIFF, WebP) plus their settings editor. Needs AmigaOS 3.5 or newer.",
+      "id" : "lumidt",
+      "install" : {
+        "alternateMD5" : [
+
+        ],
+        "directURL" : "https://www.amigaworld.de/software/lumidt/LumiDTPrefs.lha",
+        "md5" : "376f98fa80d5518eccb7e78e9f34e647",
+        "sourceType" : "direct",
+        "userDefined" : false,
+        "userVisible" : true
+      },
+      "name" : "Lumi DataTypes",
+      "provides" : [
+
+      ],
+      "recipe" : {
+        "ops" : [
+          {
+            "dest" : "Prefs/LumiDTPrefs",
+            "op" : "copyTree",
+            "src" : "LumiDTPrefs"
+          },
+          {
+            "dest" : "Prefs/LumiDTPrefs.info",
+            "op" : "drawerIcon",
+            "src" : "LumiDTPrefs.info"
+          }
+        ],
+        "recipeSchema" : 1
+      },
+      "requiredCapabilities" : [
+        "copy-tree-v1",
+        "drawer-icon-v1"
+      ],
+      "requirements" : {
+        "minCPU" : "68020"
+      },
+      "tier" : "A",
+      "version" : "47.1"
+    },
+    {
+      "archive" : {
+        "mirrors" : [
+
+        ],
+        "url" : "https://www.amigaworld.de/software/lumidt/LumiBMP.lha"
+      },
+      "category" : "Datatypes",
+      "conflicts" : [
+
+      ],
+      "deps" : [
+
+      ],
+      "description" : "BMP picture datatype of the Lumi DataTypes",
+      "id" : "lumidt-bmp",
+      "install" : {
+        "alternateMD5" : [
+
+        ],
+        "directURL" : "https://www.amigaworld.de/software/lumidt/LumiBMP.lha",
+        "md5" : "a12be1e7d0f12fe36a7885f093206ccf",
+        "sourceType" : "direct",
+        "userDefined" : false,
+        "userVisible" : false
+      },
+      "name" : "LumiBMP datatype",
+      "provides" : [
+
+      ],
+      "requiredCapabilities" : [
+        "host-builtin-v1"
+      ],
+      "requirements" : {
+        "minCPU" : "68020"
+      },
+      "tier" : "B",
+      "version" : "-"
+    },
+    {
+      "archive" : {
+        "mirrors" : [
+
+        ],
+        "url" : "https://www.amigaworld.de/software/lumidt/LumiGIF.lha"
+      },
+      "category" : "Datatypes",
+      "conflicts" : [
+
+      ],
+      "deps" : [
+
+      ],
+      "description" : "GIF picture datatype of the Lumi DataTypes",
+      "id" : "lumidt-gif",
+      "install" : {
+        "alternateMD5" : [
+
+        ],
+        "directURL" : "https://www.amigaworld.de/software/lumidt/LumiGIF.lha",
+        "md5" : "1865718c34431f808fd8d4546471fb07",
+        "sourceType" : "direct",
+        "userDefined" : false,
+        "userVisible" : false
+      },
+      "name" : "LumiGIF datatype",
+      "provides" : [
+
+      ],
+      "requiredCapabilities" : [
+        "host-builtin-v1"
+      ],
+      "requirements" : {
+        "minCPU" : "68020"
+      },
+      "tier" : "B",
+      "version" : "-"
+    },
+    {
+      "archive" : {
+        "mirrors" : [
+
+        ],
+        "url" : "https://www.amigaworld.de/software/lumidt/LumiILBM.lha"
+      },
+      "category" : "Datatypes",
+      "conflicts" : [
+
+      ],
+      "deps" : [
+
+      ],
+      "description" : "ILBM picture datatype of the Lumi DataTypes",
+      "id" : "lumidt-ilbm",
+      "install" : {
+        "alternateMD5" : [
+
+        ],
+        "directURL" : "https://www.amigaworld.de/software/lumidt/LumiILBM.lha",
+        "md5" : "64f40b6828a3272d6e8235e24fcc39c1",
+        "sourceType" : "direct",
+        "userDefined" : false,
+        "userVisible" : false
+      },
+      "name" : "LumiILBM datatype",
+      "provides" : [
+
+      ],
+      "requiredCapabilities" : [
+        "host-builtin-v1"
+      ],
+      "requirements" : {
+        "minCPU" : "68020"
+      },
+      "tier" : "B",
+      "version" : "-"
+    },
+    {
+      "archive" : {
+        "mirrors" : [
+
+        ],
+        "url" : "https://www.amigaworld.de/software/lumidt/LumiJPEG.lha"
+      },
+      "category" : "Datatypes",
+      "conflicts" : [
+
+      ],
+      "deps" : [
+
+      ],
+      "description" : "JPEG picture datatype of the Lumi DataTypes",
+      "id" : "lumidt-jpeg",
+      "install" : {
+        "alternateMD5" : [
+
+        ],
+        "directURL" : "https://www.amigaworld.de/software/lumidt/LumiJPEG.lha",
+        "md5" : "7db81599daeddf6edd8fbdc06f4db815",
+        "sourceType" : "direct",
+        "userDefined" : false,
+        "userVisible" : false
+      },
+      "name" : "LumiJPEG datatype",
+      "provides" : [
+
+      ],
+      "requiredCapabilities" : [
+        "host-builtin-v1"
+      ],
+      "requirements" : {
+        "minCPU" : "68020"
+      },
+      "tier" : "B",
+      "version" : "-"
+    },
+    {
+      "archive" : {
+        "mirrors" : [
+
+        ],
+        "url" : "https://www.amigaworld.de/software/lumidt/LumiJXL.lha"
+      },
+      "category" : "Datatypes",
+      "conflicts" : [
+
+      ],
+      "deps" : [
+
+      ],
+      "description" : "JXL picture datatype of the Lumi DataTypes",
+      "id" : "lumidt-jxl",
+      "install" : {
+        "alternateMD5" : [
+
+        ],
+        "directURL" : "https://www.amigaworld.de/software/lumidt/LumiJXL.lha",
+        "md5" : "bac701b2af7c575701a55c2f88ef2290",
+        "sourceType" : "direct",
+        "userDefined" : false,
+        "userVisible" : false
+      },
+      "name" : "LumiJXL datatype",
+      "provides" : [
+
+      ],
+      "requiredCapabilities" : [
+        "host-builtin-v1"
+      ],
+      "requirements" : {
+        "minCPU" : "68020"
+      },
+      "tier" : "B",
+      "version" : "-"
+    },
+    {
+      "archive" : {
+        "mirrors" : [
+
+        ],
+        "url" : "https://www.amigaworld.de/software/lumidt/LumiPCX.lha"
+      },
+      "category" : "Datatypes",
+      "conflicts" : [
+
+      ],
+      "deps" : [
+
+      ],
+      "description" : "PCX picture datatype of the Lumi DataTypes",
+      "id" : "lumidt-pcx",
+      "install" : {
+        "alternateMD5" : [
+
+        ],
+        "directURL" : "https://www.amigaworld.de/software/lumidt/LumiPCX.lha",
+        "md5" : "f171399552778ebb79f076917a2ccca0",
+        "sourceType" : "direct",
+        "userDefined" : false,
+        "userVisible" : false
+      },
+      "name" : "LumiPCX datatype",
+      "provides" : [
+
+      ],
+      "requiredCapabilities" : [
+        "host-builtin-v1"
+      ],
+      "requirements" : {
+        "minCPU" : "68020"
+      },
+      "tier" : "B",
+      "version" : "-"
+    },
+    {
+      "archive" : {
+        "mirrors" : [
+
+        ],
+        "url" : "https://www.amigaworld.de/software/lumidt/LumiPNG.lha"
+      },
+      "category" : "Datatypes",
+      "conflicts" : [
+
+      ],
+      "deps" : [
+
+      ],
+      "description" : "PNG picture datatype of the Lumi DataTypes",
+      "id" : "lumidt-png",
+      "install" : {
+        "alternateMD5" : [
+
+        ],
+        "directURL" : "https://www.amigaworld.de/software/lumidt/LumiPNG.lha",
+        "md5" : "7cdf26f47c505620d078b9b9370ad340",
+        "sourceType" : "direct",
+        "userDefined" : false,
+        "userVisible" : false
+      },
+      "name" : "LumiPNG datatype",
+      "provides" : [
+
+      ],
+      "requiredCapabilities" : [
+        "host-builtin-v1"
+      ],
+      "requirements" : {
+        "minCPU" : "68020"
+      },
+      "tier" : "B",
+      "version" : "-"
+    },
+    {
+      "archive" : {
+        "mirrors" : [
+
+        ],
+        "url" : "https://www.amigaworld.de/software/lumidt/LumiPSD.lha"
+      },
+      "category" : "Datatypes",
+      "conflicts" : [
+
+      ],
+      "deps" : [
+
+      ],
+      "description" : "PSD picture datatype of the Lumi DataTypes",
+      "id" : "lumidt-psd",
+      "install" : {
+        "alternateMD5" : [
+
+        ],
+        "directURL" : "https://www.amigaworld.de/software/lumidt/LumiPSD.lha",
+        "md5" : "7655100aa0415a84c0449a52398a5bc9",
+        "sourceType" : "direct",
+        "userDefined" : false,
+        "userVisible" : false
+      },
+      "name" : "LumiPSD datatype",
+      "provides" : [
+
+      ],
+      "requiredCapabilities" : [
+        "host-builtin-v1"
+      ],
+      "requirements" : {
+        "minCPU" : "68020"
+      },
+      "tier" : "B",
+      "version" : "-"
+    },
+    {
+      "archive" : {
+        "mirrors" : [
+
+        ],
+        "url" : "https://www.amigaworld.de/software/lumidt/LumiSVG.lha"
+      },
+      "category" : "Datatypes",
+      "conflicts" : [
+
+      ],
+      "deps" : [
+
+      ],
+      "description" : "SVG picture datatype of the Lumi DataTypes",
+      "id" : "lumidt-svg",
+      "install" : {
+        "alternateMD5" : [
+
+        ],
+        "directURL" : "https://www.amigaworld.de/software/lumidt/LumiSVG.lha",
+        "md5" : "09fc989daafb704397fb1ad140c96d8a",
+        "sourceType" : "direct",
+        "userDefined" : false,
+        "userVisible" : false
+      },
+      "name" : "LumiSVG datatype",
+      "provides" : [
+
+      ],
+      "requiredCapabilities" : [
+        "host-builtin-v1"
+      ],
+      "requirements" : {
+        "minCPU" : "68020"
+      },
+      "tier" : "B",
+      "version" : "-"
+    },
+    {
+      "archive" : {
+        "mirrors" : [
+
+        ],
+        "url" : "https://www.amigaworld.de/software/lumidt/LumiTGA.lha"
+      },
+      "category" : "Datatypes",
+      "conflicts" : [
+
+      ],
+      "deps" : [
+
+      ],
+      "description" : "TGA picture datatype of the Lumi DataTypes",
+      "id" : "lumidt-tga",
+      "install" : {
+        "alternateMD5" : [
+
+        ],
+        "directURL" : "https://www.amigaworld.de/software/lumidt/LumiTGA.lha",
+        "md5" : "80b63e4674f88ba2d4f82f6ec8d88843",
+        "sourceType" : "direct",
+        "userDefined" : false,
+        "userVisible" : false
+      },
+      "name" : "LumiTGA datatype",
+      "provides" : [
+
+      ],
+      "requiredCapabilities" : [
+        "host-builtin-v1"
+      ],
+      "requirements" : {
+        "minCPU" : "68020"
+      },
+      "tier" : "B",
+      "version" : "-"
+    },
+    {
+      "archive" : {
+        "mirrors" : [
+
+        ],
+        "url" : "https://www.amigaworld.de/software/lumidt/LumiTIFF.lha"
+      },
+      "category" : "Datatypes",
+      "conflicts" : [
+
+      ],
+      "deps" : [
+
+      ],
+      "description" : "TIFF picture datatype of the Lumi DataTypes",
+      "id" : "lumidt-tiff",
+      "install" : {
+        "alternateMD5" : [
+
+        ],
+        "directURL" : "https://www.amigaworld.de/software/lumidt/LumiTIFF.lha",
+        "md5" : "fa35ad7d5c5224079c524e11921929cf",
+        "sourceType" : "direct",
+        "userDefined" : false,
+        "userVisible" : false
+      },
+      "name" : "LumiTIFF datatype",
+      "provides" : [
+
+      ],
+      "requiredCapabilities" : [
+        "host-builtin-v1"
+      ],
+      "requirements" : {
+        "minCPU" : "68020"
+      },
+      "tier" : "B",
+      "version" : "-"
+    },
+    {
+      "archive" : {
+        "mirrors" : [
+
+        ],
+        "url" : "https://www.amigaworld.de/software/lumidt/LumiWebP.lha"
+      },
+      "category" : "Datatypes",
+      "conflicts" : [
+
+      ],
+      "deps" : [
+
+      ],
+      "description" : "WebP picture datatype of the Lumi DataTypes",
+      "id" : "lumidt-webp",
+      "install" : {
+        "alternateMD5" : [
+
+        ],
+        "directURL" : "https://www.amigaworld.de/software/lumidt/LumiWebP.lha",
+        "md5" : "3a7d5d728ddd2d89031426b2e80d01d8",
+        "sourceType" : "direct",
+        "userDefined" : false,
+        "userVisible" : false
+      },
+      "name" : "LumiWebP datatype",
+      "provides" : [
+
+      ],
+      "requiredCapabilities" : [
+        "host-builtin-v1"
+      ],
+      "requirements" : {
+        "minCPU" : "68020"
+      },
+      "tier" : "B",
+      "version" : "-"
+    },
+    {
       "added" : "2026-07-26",
       "archive" : {
         "mirrors" : [
@@ -5311,6 +5977,67 @@
       },
       "tier" : "A",
       "version" : "1.2"
+    },
+    {
+      "archive" : {
+        "mirrors" : [
+
+        ],
+        "url" : "https://www.amigaworld.de/software/lumigram/LumiGram.lha"
+      },
+      "category" : "Network",
+      "conflicts" : [
+
+      ],
+      "deps" : [
+        {
+          "id" : "mui38"
+        },
+        {
+          "id" : "amissl"
+        }
+      ],
+      "description" : "Telegram client that talks to Telegram itself, with no gateway (68040+ recommended)",
+      "id" : "lumigram",
+      "install" : {
+        "alternateMD5" : [
+
+        ],
+        "directURL" : "https://www.amigaworld.de/software/lumigram/LumiGram.lha",
+        "md5" : "7f95f6f548e0f82f118f92adffdf45a7",
+        "networkStack" : "roadshowDemo",
+        "sourceType" : "direct",
+        "userDefined" : false,
+        "userVisible" : true
+      },
+      "name" : "LumiGram",
+      "provides" : [
+
+      ],
+      "recipe" : {
+        "ops" : [
+          {
+            "dest" : "Programs/LumiGram",
+            "op" : "copyTree",
+            "src" : "LumiGram"
+          },
+          {
+            "dest" : "Programs/LumiGram.info",
+            "op" : "drawerIcon",
+            "src" : "LumiGram.info"
+          }
+        ],
+        "recipeSchema" : 1
+      },
+      "requiredCapabilities" : [
+        "copy-tree-v1",
+        "drawer-icon-v1"
+      ],
+      "requirements" : {
+        "minCPU" : "68020"
+      },
+      "tier" : "A",
+      "version" : "0.5"
     },
     {
       "added" : "2026-07-26",
@@ -5403,6 +6130,200 @@
       "version" : "1.1"
     },
     {
+      "archive" : {
+        "mirrors" : [
+
+        ],
+        "url" : "https://www.amigaworld.de/software/lumismb/LumiSMB.lha"
+      },
+      "category" : "Network",
+      "conflicts" : [
+
+      ],
+      "deps" : [
+        {
+          "id" : "mui38"
+        },
+        {
+          "id" : "nlist.mcc"
+        }
+      ],
+      "description" : "SMB2/3 file server: share Amiga drawers with Windows, Mac and Linux",
+      "id" : "lumismb",
+      "install" : {
+        "alternateMD5" : [
+
+        ],
+        "directURL" : "https://www.amigaworld.de/software/lumismb/LumiSMB.lha",
+        "md5" : "765f71b5ac3fc9b5d83902e234ef239b",
+        "networkStack" : "roadshowDemo",
+        "sourceType" : "direct",
+        "userDefined" : false,
+        "userVisible" : true
+      },
+      "name" : "LumiSMB",
+      "provides" : [
+
+      ],
+      "recipe" : {
+        "ops" : [
+          {
+            "dest" : "Programs/LumiSMB",
+            "op" : "copyTree",
+            "src" : "LumiSMB"
+          },
+          {
+            "dest" : "Programs/LumiSMB.info",
+            "op" : "drawerIcon",
+            "src" : "LumiSMB.info"
+          }
+        ],
+        "recipeSchema" : 1
+      },
+      "requiredCapabilities" : [
+        "copy-tree-v1",
+        "drawer-icon-v1"
+      ],
+      "requirements" : {
+        "minCPU" : "68020"
+      },
+      "tier" : "A",
+      "version" : "1.0"
+    },
+    {
+      "archive" : {
+        "mirrors" : [
+
+        ],
+        "url" : "https://www.amigaworld.de/software/lumisnap/LumiSnap.lha"
+      },
+      "category" : "Utilities",
+      "conflicts" : [
+
+      ],
+      "deps" : [
+        {
+          "id" : "mui38"
+        },
+        {
+          "id" : "nlist.mcc"
+        },
+        {
+          "id" : "thebarmcc"
+        },
+        {
+          "id" : "amissl"
+        }
+      ],
+      "description" : "Screenshots of a screen, window or region, with annotations; saves PNG, IFF, JPEG or GIF",
+      "id" : "lumisnap",
+      "install" : {
+        "alternateMD5" : [
+
+        ],
+        "directURL" : "https://www.amigaworld.de/software/lumisnap/LumiSnap.lha",
+        "md5" : "82d33b63454a2c6aaeb04e8fdceae211",
+        "sourceType" : "direct",
+        "userDefined" : false,
+        "userVisible" : true
+      },
+      "name" : "LumiSnap",
+      "provides" : [
+
+      ],
+      "recipe" : {
+        "ops" : [
+          {
+            "dest" : "Programs/LumiSnap",
+            "op" : "copyTree",
+            "src" : "LumiSnap"
+          },
+          {
+            "dest" : "Programs/LumiSnap.info",
+            "op" : "drawerIcon",
+            "src" : "LumiSnap.info"
+          }
+        ],
+        "recipeSchema" : 1
+      },
+      "requiredCapabilities" : [
+        "copy-tree-v1",
+        "drawer-icon-v1"
+      ],
+      "requirements" : {
+        "minCPU" : "68020"
+      },
+      "tier" : "A",
+      "version" : "0.5"
+    },
+    {
+      "archive" : {
+        "mirrors" : [
+
+        ],
+        "url" : "https://www.amigaworld.de/software/lumitorrent/LumiTorrent.lha"
+      },
+      "category" : "Network",
+      "conflicts" : [
+
+      ],
+      "deps" : [
+        {
+          "id" : "mui38"
+        },
+        {
+          "id" : "nlist.mcc"
+        },
+        {
+          "id" : "thebarmcc"
+        },
+        {
+          "id" : "amissl"
+        }
+      ],
+      "description" : "BitTorrent client with magnet links, DHT and encryption",
+      "id" : "lumitorrent",
+      "install" : {
+        "alternateMD5" : [
+
+        ],
+        "directURL" : "https://www.amigaworld.de/software/lumitorrent/LumiTorrent.lha",
+        "md5" : "b5e51822188bca8b6b5531125857dce2",
+        "networkStack" : "roadshowDemo",
+        "sourceType" : "direct",
+        "userDefined" : false,
+        "userVisible" : true
+      },
+      "name" : "LumiTorrent",
+      "provides" : [
+
+      ],
+      "recipe" : {
+        "ops" : [
+          {
+            "dest" : "Programs/LumiTorrent",
+            "op" : "copyTree",
+            "src" : "LumiTorrent"
+          },
+          {
+            "dest" : "Programs/LumiTorrent.info",
+            "op" : "drawerIcon",
+            "src" : "LumiTorrent.info"
+          }
+        ],
+        "recipeSchema" : 1
+      },
+      "requiredCapabilities" : [
+        "copy-tree-v1",
+        "drawer-icon-v1"
+      ],
+      "requirements" : {
+        "minCPU" : "68020"
+      },
+      "tier" : "A",
+      "version" : "1.0"
+    },
+    {
       "added" : "2026-07-26",
       "archive" : {
         "mirrors" : [
@@ -5446,6 +6367,72 @@
       ],
       "tier" : "A",
       "version" : "1.3"
+    },
+    {
+      "archive" : {
+        "mirrors" : [
+
+        ],
+        "url" : "https://www.amigaworld.de/software/lumizip/LumiZip.lha"
+      },
+      "category" : "Utilities",
+      "conflicts" : [
+
+      ],
+      "deps" : [
+        {
+          "id" : "mui38"
+        },
+        {
+          "id" : "nlist.mcc"
+        },
+        {
+          "id" : "thebarmcc"
+        },
+        {
+          "id" : "sevenzip"
+        }
+      ],
+      "description" : "Archive manager for about sixty formats (7z, zip, tar, lha, iso ...). Brings 7-Zip along.",
+      "id" : "lumizip",
+      "install" : {
+        "alternateMD5" : [
+
+        ],
+        "directURL" : "https://www.amigaworld.de/software/lumizip/LumiZip.lha",
+        "md5" : "a1a768b15409ba79ac45e21518bddcba",
+        "sourceType" : "direct",
+        "userDefined" : false,
+        "userVisible" : true
+      },
+      "name" : "LumiZip",
+      "provides" : [
+
+      ],
+      "recipe" : {
+        "ops" : [
+          {
+            "dest" : "Programs/LumiZip",
+            "op" : "copyTree",
+            "src" : "LumiZip"
+          },
+          {
+            "dest" : "Programs/LumiZip.info",
+            "op" : "drawerIcon",
+            "src" : "LumiZip.info"
+          }
+        ],
+        "recipeSchema" : 1
+      },
+      "requiredCapabilities" : [
+        "copy-tree-v1",
+        "drawer-icon-v1"
+      ],
+      "requirements" : {
+        "minCPU" : "68020"
+      },
+      "tier" : "A",
+      "version" : "1.0"
     },
     {
       "added" : "2026-07-27",
@@ -7378,8 +8365,8 @@
           "http://us.aminet.net/dev/misc/REDPILLGameCreator.lha",
           "http://se.aminet.net/dev/misc/REDPILLGameCreator.lha"
         ],
-        "sha256" : "35f8cb948f8cbbc316ef136486a8874693544e6993eaef61510aabd5268e389c",
-        "sizeBytes" : 15150244,
+        "sha256" : "1652471257a614452ec7f74e5dc92ccdfab12bef251f156a404cfbdee80228e3",
+        "sizeBytes" : 15185569,
         "url" : "http://aminet.net/dev/misc/REDPILLGameCreator.lha"
       },
       "category" : "Development",
@@ -7402,7 +8389,7 @@
         "minKS" : "3.0"
       },
       "tier" : "A",
-      "version" : "0.9.79"
+      "version" : "0.9.80"
     },
     {
       "added" : "2026-07-27",
@@ -8254,6 +9241,45 @@
       "version" : "2.5.1.40"
     },
     {
+      "archive" : {
+        "mirrors" : [
+
+        ],
+        "url" : "http://aminet.net/util/arc/7zip.lha"
+      },
+      "category" : "Utilities",
+      "conflicts" : [
+
+      ],
+      "deps" : [
+
+      ],
+      "description" : "7zz, the command-line 7-Zip 26.06, in C: (68020+)",
+      "id" : "sevenzip",
+      "install" : {
+        "alternateMD5" : [
+
+        ],
+        "aminetPath" : "util/arc/7zip.lha",
+        "md5" : "b75e321eead52100af6c9bde84cd04dd",
+        "sourceType" : "aminet",
+        "userDefined" : false,
+        "userVisible" : true
+      },
+      "name" : "7-Zip",
+      "provides" : [
+
+      ],
+      "requiredCapabilities" : [
+        "host-builtin-v1"
+      ],
+      "requirements" : {
+        "minCPU" : "68020"
+      },
+      "tier" : "B",
+      "version" : "26.06"
+    },
+    {
       "added" : "2026-07-27",
       "archive" : {
         "mirrors" : [
@@ -9007,6 +10033,45 @@
       ],
       "tier" : "A",
       "version" : "15.28"
+    },
+    {
+      "archive" : {
+        "mirrors" : [
+
+        ],
+        "url" : "http://aminet.net/dev/mui/MCC_TheBar-26.22.lha"
+      },
+      "category" : "Libraries",
+      "conflicts" : [
+
+      ],
+      "deps" : [
+
+      ],
+      "description" : "TheBar toolbar MUI classes (68020+), needed by LumiPass, LumiSnap, LumiTorrent and LumiZip",
+      "id" : "thebarmcc",
+      "install" : {
+        "alternateMD5" : [
+
+        ],
+        "aminetPath" : "dev/mui/MCC_TheBar-26.22.lha",
+        "md5" : "3999b3cadc59721522bc341772984918",
+        "sourceType" : "aminet",
+        "userDefined" : false,
+        "userVisible" : false
+      },
+      "name" : "TheBar.mcc",
+      "provides" : [
+
+      ],
+      "requiredCapabilities" : [
+        "host-builtin-v1"
+      ],
+      "requirements" : {
+        "minCPU" : "68020"
+      },
+      "tier" : "B",
+      "version" : "26.22"
     },
     {
       "added" : "2026-07-24",
