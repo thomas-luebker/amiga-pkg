@@ -650,12 +650,12 @@
       "added" : "2026-07-24",
       "archive" : {
         "mirrors" : [
-          "https://juen.in/repo/amelinium/2.0.8/Amelinium.lha",
+          "https://juen.in/repo/amelinium/2.0.9/Amelinium.lha",
           "http://aminet.net/comm/www/Amelinium.lha"
         ],
-        "sha256" : "0742e3b2087933d4c11e44ccc228147d56666cd84b84e012fdb2192df127a6b4",
-        "sizeBytes" : 75104702,
-        "url" : "http://juen.in/repo/amelinium/2.0.8/Amelinium.lha"
+        "sha256" : "1f7f1bfb0b33cf9a3718f4fc1990074f076951bd7057dbc2c98df7f965c070d1",
+        "sizeBytes" : 76105441,
+        "url" : "http://juen.in/repo/amelinium/2.0.9/Amelinium.lha"
       },
       "category" : "Internet",
       "conflicts" : [
@@ -677,7 +677,7 @@
         "network" : true
       },
       "tier" : "A",
-      "version" : "2.0.8"
+      "version" : "2.0.9"
     },
     {
       "added" : "2026-08-09",
@@ -1554,10 +1554,13 @@
       "version" : "0.64"
     },
     {
+      "added" : "2026-12-16",
       "archive" : {
         "mirrors" : [
 
         ],
+        "sha256" : "01121f17492d50b29e54757416fe92ea3c539f688445eb4e180007c2bb7e3f91",
+        "sizeBytes" : 1358202,
         "url" : "https://github.com/thomas-luebker/amitosh/releases/download/v0.2.4/Amitosh-0.2.4-preview.lha"
       },
       "category" : "Utilities",
@@ -1567,29 +1570,37 @@
       "deps" : [
 
       ],
-      "description" : "Runs Mac OS 7.5 to 8.1 natively on the Amiga's CPU, in a window or on its own screen. Needs a 68020 or better and your own Mac ROM and Mac OS disk image; neither is included. Preview software.",
+      "description" : "Runs Mac OS 7.5 to 8.1 natively on the Amiga's CPU, in a window or on its own screen. Needs a 68020 or better and your own Mac ROM and Mac OS disk image; neither is included. Preview software. [download needs AmiSSL - https host]",
       "id" : "amitosh",
-      "install" : {
-        "alternateMD5" : [
-
-        ],
-        "directURL" : "https://github.com/thomas-luebker/amitosh/releases/download/v0.2.4/Amitosh-0.2.4-preview.lha",
-        "md5" : "de436018f06f0ad4943d6c3d2422a9f6",
-        "sourceType" : "direct",
-        "userDefined" : false,
-        "userVisible" : true
-      },
-      "name" : "Amitosh (preview)",
+      "name" : "Amitosh",
       "provides" : [
 
       ],
+      "recipe" : {
+        "ops" : [
+          {
+            "dest" : "Programs/Amitosh",
+            "op" : "copyTree",
+            "src" : "Amitosh"
+          },
+          {
+            "dest" : "Programs/Amitosh.info",
+            "op" : "drawerIcon",
+            "src" : "Amitosh.info"
+          }
+        ],
+        "recipeSchema" : 1
+      },
       "requiredCapabilities" : [
-        "host-builtin-v1"
+        "copy-tree-v1",
+        "drawer-icon-v1"
       ],
       "requirements" : {
-        "minCPU" : "68020"
+        "architecture" : "m68k-amigaos",
+        "minCPU" : "68020",
+        "minKS" : "3.0"
       },
-      "tier" : "B",
+      "tier" : "A",
       "version" : "0.2.4"
     },
     {
@@ -1599,8 +1610,8 @@
           "http://us.aminet.net/misc/emu/AmiVms.lha",
           "http://se.aminet.net/misc/emu/AmiVms.lha"
         ],
-        "sha256" : "e0f91061b1930f5a8f60264a6706d61f6dd16c58cb514a22852b089d38a8a68b",
-        "sizeBytes" : 4155483,
+        "sha256" : "f05997e0759a2f377e477853c9a71c0804b76a5b0ab5f553f630a8931c55892c",
+        "sizeBytes" : 4159902,
         "url" : "http://aminet.net/misc/emu/AmiVms.lha"
       },
       "category" : "Emulation",
@@ -5323,6 +5334,8 @@
         "mirrors" : [
 
         ],
+        "sha256" : "75b3640f282d1ea699f93a16d6c2a66f035e44794ebdb6e35f1509b8ed49b4f8",
+        "sizeBytes" : 536224,
         "url" : "https://www.amigaworld.de/software/lumiamp/LumiAMP.lha"
       },
       "category" : "Multimedia",
@@ -5386,6 +5399,8 @@
         "mirrors" : [
 
         ],
+        "sha256" : "b9a1490c860e0c5e82e9d54d8ecb3c0d73f9ef8a8292adefcf624a9751e87e19",
+        "sizeBytes" : 128173,
         "url" : "https://www.amigaworld.de/software/lumidt/LumiDTPrefs.lha"
       },
       "category" : "Datatypes",
@@ -5482,6 +5497,8 @@
         "mirrors" : [
 
         ],
+        "sha256" : "2ce058ee147f517536c1fec5235a94eadaae3eb3dcb14c6f4e4ec84065adc4db",
+        "sizeBytes" : 104958,
         "url" : "https://www.amigaworld.de/software/lumidt/LumiBMP.lha"
       },
       "category" : "Datatypes",
@@ -5521,6 +5538,8 @@
         "mirrors" : [
 
         ],
+        "sha256" : "01b6fd7e77981f7244e05894483f0f78de8dbf4b2abd615370c9d2faf5b26e09",
+        "sizeBytes" : 93479,
         "url" : "https://www.amigaworld.de/software/lumidt/LumiGIF.lha"
       },
       "category" : "Datatypes",
@@ -5560,6 +5579,8 @@
         "mirrors" : [
 
         ],
+        "sha256" : "344833ec0ba44d3503f72327e6335710409e5d3c7e12cf01b1a5a4ef2793b302",
+        "sizeBytes" : 104605,
         "url" : "https://www.amigaworld.de/software/lumidt/LumiILBM.lha"
       },
       "category" : "Datatypes",
@@ -5599,6 +5620,8 @@
         "mirrors" : [
 
         ],
+        "sha256" : "59476b17f69f201a7a9d98f580eeee0545357def677c91061bf2f1f4acce306a",
+        "sizeBytes" : 456801,
         "url" : "https://www.amigaworld.de/software/lumidt/LumiJPEG.lha"
       },
       "category" : "Datatypes",
@@ -5638,6 +5661,8 @@
         "mirrors" : [
 
         ],
+        "sha256" : "3e609e3aeec6eca04a7bf907f599c8ff07dbe31e26fd2bfa98aa6efec3b8a016",
+        "sizeBytes" : 2165309,
         "url" : "https://www.amigaworld.de/software/lumidt/LumiJXL.lha"
       },
       "category" : "Datatypes",
@@ -5677,6 +5702,8 @@
         "mirrors" : [
 
         ],
+        "sha256" : "402cecfa221632f963fe483b73ccacd433233bf80b3b805e402adc4ac9f30850",
+        "sizeBytes" : 97847,
         "url" : "https://www.amigaworld.de/software/lumidt/LumiPCX.lha"
       },
       "category" : "Datatypes",
@@ -5716,6 +5743,8 @@
         "mirrors" : [
 
         ],
+        "sha256" : "08b3500de4d6f381bb734a03b1225b8fb57d44a0aa3a6d9101686cd794faea97",
+        "sizeBytes" : 405449,
         "url" : "https://www.amigaworld.de/software/lumidt/LumiPNG.lha"
       },
       "category" : "Datatypes",
@@ -5755,6 +5784,8 @@
         "mirrors" : [
 
         ],
+        "sha256" : "24de74e44e41cd7e5d0f3cda63121734dff76a2750ff52fa0287bed800fbbb06",
+        "sizeBytes" : 182594,
         "url" : "https://www.amigaworld.de/software/lumidt/LumiPSD.lha"
       },
       "category" : "Datatypes",
@@ -5794,6 +5825,8 @@
         "mirrors" : [
 
         ],
+        "sha256" : "c5dd061cd5793b4906afcc8f3635291021e62cff25a03ccb150aa62e4565fad6",
+        "sizeBytes" : 429321,
         "url" : "https://www.amigaworld.de/software/lumidt/LumiSVG.lha"
       },
       "category" : "Datatypes",
@@ -5833,6 +5866,8 @@
         "mirrors" : [
 
         ],
+        "sha256" : "e42739a9beba0f0ac2dde6b96d1fab12cb73aaa629353d9725d0ebe14089d08d",
+        "sizeBytes" : 109693,
         "url" : "https://www.amigaworld.de/software/lumidt/LumiTGA.lha"
       },
       "category" : "Datatypes",
@@ -5872,6 +5907,8 @@
         "mirrors" : [
 
         ],
+        "sha256" : "a4e005513898cb39436e2252920c2a07955d50b6e5cf5ac7c774eb178cecd42a",
+        "sizeBytes" : 567428,
         "url" : "https://www.amigaworld.de/software/lumidt/LumiTIFF.lha"
       },
       "category" : "Datatypes",
@@ -5911,6 +5948,8 @@
         "mirrors" : [
 
         ],
+        "sha256" : "4a38f102c412ea1e700f4665ae0cb467ce9f9c0627fffe93c051800e6e9a8d93",
+        "sizeBytes" : 441529,
         "url" : "https://www.amigaworld.de/software/lumidt/LumiWebP.lha"
       },
       "category" : "Datatypes",
@@ -5983,6 +6022,8 @@
         "mirrors" : [
 
         ],
+        "sha256" : "1846276e893aa6f22e0152ec2ddc99d77ca4e77c26c49cae58bd196b580fb2d8",
+        "sizeBytes" : 5199596,
         "url" : "https://www.amigaworld.de/software/lumigram/LumiGram.lha"
       },
       "category" : "Network",
@@ -6090,9 +6131,9 @@
         "mirrors" : [
 
         ],
-        "sha256" : "5bfa09f0cf0c6176faf58803cab9746de5772a2ba33bf493962b4fda06021f67",
-        "sizeBytes" : 77850,
-        "url" : "https://www.amigaworld.de/software/lumireg/LumiReg_1.1.lha"
+        "sha256" : "d8f63ead22c0deaaaddfa1dffba6ab2eaad6989d1581224cda693e46d0b0d248",
+        "sizeBytes" : 108725,
+        "url" : "https://www.amigaworld.de/software/lumireg/LumiReg.lha"
       },
       "category" : "Network",
       "conflicts" : [
@@ -6127,13 +6168,15 @@
         "drawer-icon-v1"
       ],
       "tier" : "A",
-      "version" : "1.1"
+      "version" : "1.6"
     },
     {
       "archive" : {
         "mirrors" : [
 
         ],
+        "sha256" : "6c68f2f6ba6368e3923e46fab3eb3fc3c973d902baacf0eb34f08d8c996f5b7f",
+        "sizeBytes" : 560655,
         "url" : "https://www.amigaworld.de/software/lumismb/LumiSMB.lha"
       },
       "category" : "Network",
@@ -6195,6 +6238,8 @@
         "mirrors" : [
 
         ],
+        "sha256" : "e40005cc56b0e851fc2c2afd5a323245d3303c2e2947dc57d5c89487374cb4b9",
+        "sizeBytes" : 588341,
         "url" : "https://www.amigaworld.de/software/lumisnap/LumiSnap.lha"
       },
       "category" : "Utilities",
@@ -6261,6 +6306,8 @@
         "mirrors" : [
 
         ],
+        "sha256" : "b39d5d6edc1c7fbf6f69773c995fb03f102571e709b564bd821dbd23ed313f3c",
+        "sizeBytes" : 316053,
         "url" : "https://www.amigaworld.de/software/lumitorrent/LumiTorrent.lha"
       },
       "category" : "Network",
@@ -6373,6 +6420,8 @@
         "mirrors" : [
 
         ],
+        "sha256" : "bf6e6142222f97fe95a8b3388443508386718827079d431433392fca419328a0",
+        "sizeBytes" : 330806,
         "url" : "https://www.amigaworld.de/software/lumizip/LumiZip.lha"
       },
       "category" : "Utilities",
@@ -9245,6 +9294,8 @@
         "mirrors" : [
 
         ],
+        "sha256" : "96d44c3020943fe8bfaeaa6f31c3fb867e6e9c6ff150d2aa17aca4bcb55bc7c5",
+        "sizeBytes" : 2945612,
         "url" : "http://aminet.net/util/arc/7zip.lha"
       },
       "category" : "Utilities",
@@ -10039,6 +10090,8 @@
         "mirrors" : [
 
         ],
+        "sha256" : "a7b6f2fe3e28da4d4db462a49248161d05b3f87323e0c8843d81074f9ccdf19a",
+        "sizeBytes" : 1723555,
         "url" : "http://aminet.net/dev/mui/MCC_TheBar-26.22.lha"
       },
       "category" : "Libraries",
