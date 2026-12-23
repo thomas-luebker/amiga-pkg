@@ -1,9 +1,9 @@
 {
   "archive": {
     "mirrors": [],
-    "sha256": "0b8fc9d8c2600999ba66da34a0460437022f4a5d5299e9878966cda8c27888f9",
-    "sizeBytes": 59415569,
-    "url": "http://aminet.net/game/misc/ScummVM_RTG_060.lha"
+    "sha256": "412f2c71fb6340cea045262b29c6a3c84b0f6f1a38ef732b46b48e4248059b7a",
+    "sizeBytes": 6597590,
+    "url": "http://aminet.net/game/misc/scummvm-1.0.0.lha"
   },
   "category": "Games",
   "conflicts": [],
@@ -23,5 +23,5 @@
     "host-builtin-v1"
   ],
   "tier": "B",
-  "version": "2.5.1.40"
+  "version": "1.0.0"
 }
