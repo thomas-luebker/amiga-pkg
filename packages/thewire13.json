@@ -5,8 +5,8 @@
       "http://us.aminet.net/comm/tcp/TheWire13.lha",
       "http://se.aminet.net/comm/tcp/TheWire13.lha"
     ],
-    "sha256": "1a837360e35b5c2eb3fc8b12d3d4da5329d4526ba69d8de0d193f6860a90977e",
-    "sizeBytes": 152860,
+    "sha256": "69bd21bc5a389042142c1e65de5aeb9997c651e1ce5a979e22cee217e2892671",
+    "sizeBytes": 153201,
     "url": "http://aminet.net/comm/tcp/TheWire13.lha"
   },
   "category": "Internet",
@@ -18,5 +18,5 @@
   "provides": [],
   "requiredCapabilities": [],
   "tier": "A",
-  "version": "1.9.1"
+  "version": "1.9.2"
 }

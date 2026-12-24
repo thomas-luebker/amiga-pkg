@@ -2,12 +2,12 @@
   "added": "2026-07-27",
   "archive": {
     "mirrors": [
-      "http://us.aminet.net/dev/asm/ASMPro1.22.lha",
-      "http://se.aminet.net/dev/asm/ASMPro1.22.lha"
+      "http://us.aminet.net/dev/asm/ASMPro1.23.lha",
+      "http://se.aminet.net/dev/asm/ASMPro1.23.lha"
     ],
-    "sha256": "bcec32daafb523177e8c264c3276bcb31fc691cabbbd3c3ebfcab4d761682739",
-    "sizeBytes": 207461,
-    "url": "http://aminet.net/dev/asm/ASMPro1.22.lha"
+    "sha256": "143afb57ba3b772d2d9482a50490d16e7b2b6348e0686585334b2ecfa899ea79",
+    "sizeBytes": 207569,
+    "url": "http://aminet.net/dev/asm/ASMPro1.23.lha"
   },
   "category": "Development",
   "conflicts": [],
@@ -21,5 +21,5 @@
     "minKS": "2.0"
   },
   "tier": "A",
-  "version": "1.22"
+  "version": "1.23"
 }

@@ -650,12 +650,12 @@
       "added" : "2026-07-24",
       "archive" : {
         "mirrors" : [
-          "https://juen.in/repo/amelinium/2.0.9/Amelinium.lha",
+          "https://juen.in/repo/amelinium/2.1.0/Amelinium.lha",
           "http://aminet.net/comm/www/Amelinium.lha"
         ],
-        "sha256" : "1f7f1bfb0b33cf9a3718f4fc1990074f076951bd7057dbc2c98df7f965c070d1",
-        "sizeBytes" : 76105441,
-        "url" : "http://juen.in/repo/amelinium/2.0.9/Amelinium.lha"
+        "sha256" : "4aae4bbb0e3680fde1a1fae6dfb4f74e348bd568ab3846ee28ebb68868390d97",
+        "sizeBytes" : 77472959,
+        "url" : "http://juen.in/repo/amelinium/2.1.0/Amelinium.lha"
       },
       "category" : "Internet",
       "conflicts" : [
@@ -677,7 +677,7 @@
         "network" : true
       },
       "tier" : "A",
-      "version" : "2.0.9"
+      "version" : "2.1.0"
     },
     {
       "added" : "2026-08-09",
@@ -847,8 +847,8 @@
           "http://us.aminet.net/misc/emu/AmiArcadia.lha",
           "http://se.aminet.net/misc/emu/AmiArcadia.lha"
         ],
-        "sha256" : "58d13807827ab73a32665e209145b5d775a27826ff5f6f52da0ab5cfeb07fc96",
-        "sizeBytes" : 11065335,
+        "sha256" : "4fe666a68ca39cdc6bc42b8464c97561876414284b12aeea00f8a65d4b6f7161",
+        "sizeBytes" : 11084721,
         "url" : "http://aminet.net/misc/emu/AmiArcadia.lha"
       },
       "category" : "Emulation",
@@ -872,7 +872,7 @@
         "minKS" : "3.2"
       },
       "tier" : "A",
-      "version" : "37.11"
+      "version" : "37.12"
     },
     {
       "added" : "2026-07-24",
@@ -1766,12 +1766,12 @@
       "added" : "2026-07-27",
       "archive" : {
         "mirrors" : [
-          "http://us.aminet.net/dev/asm/ASMPro1.22.lha",
-          "http://se.aminet.net/dev/asm/ASMPro1.22.lha"
+          "http://us.aminet.net/dev/asm/ASMPro1.23.lha",
+          "http://se.aminet.net/dev/asm/ASMPro1.23.lha"
         ],
-        "sha256" : "bcec32daafb523177e8c264c3276bcb31fc691cabbbd3c3ebfcab4d761682739",
-        "sizeBytes" : 207461,
-        "url" : "http://aminet.net/dev/asm/ASMPro1.22.lha"
+        "sha256" : "143afb57ba3b772d2d9482a50490d16e7b2b6348e0686585334b2ecfa899ea79",
+        "sizeBytes" : 207569,
+        "url" : "http://aminet.net/dev/asm/ASMPro1.23.lha"
       },
       "category" : "Development",
       "conflicts" : [
@@ -1793,7 +1793,7 @@
         "minKS" : "2.0"
       },
       "tier" : "A",
-      "version" : "1.22"
+      "version" : "1.23"
     },
     {
       "added" : "2026-07-27",
@@ -10133,8 +10133,8 @@
           "http://us.aminet.net/comm/tcp/TheWire13.lha",
           "http://se.aminet.net/comm/tcp/TheWire13.lha"
         ],
-        "sha256" : "1a837360e35b5c2eb3fc8b12d3d4da5329d4526ba69d8de0d193f6860a90977e",
-        "sizeBytes" : 152860,
+        "sha256" : "69bd21bc5a389042142c1e65de5aeb9997c651e1ce5a979e22cee217e2892671",
+        "sizeBytes" : 153201,
         "url" : "http://aminet.net/comm/tcp/TheWire13.lha"
       },
       "category" : "Internet",
@@ -10154,7 +10154,7 @@
 
       ],
       "tier" : "A",
-      "version" : "1.9.1"
+      "version" : "1.9.2"
     },
     {
       "added" : "2026-07-27",
