@@ -650,12 +650,12 @@
       "added" : "2026-07-24",
       "archive" : {
         "mirrors" : [
-          "https://juen.in/repo/amelinium/2.1.0/Amelinium.lha",
+          "https://juen.in/repo/amelinium/2.1.1/Amelinium.lha",
           "http://aminet.net/comm/www/Amelinium.lha"
         ],
-        "sha256" : "4aae4bbb0e3680fde1a1fae6dfb4f74e348bd568ab3846ee28ebb68868390d97",
-        "sizeBytes" : 77472959,
-        "url" : "http://juen.in/repo/amelinium/2.1.0/Amelinium.lha"
+        "sha256" : "1eccea8b3e08602f5f583cbaaafc61aec899ac54ab0dab022c155ac677ad22cc",
+        "sizeBytes" : 80279007,
+        "url" : "http://juen.in/repo/amelinium/2.1.1/Amelinium.lha"
       },
       "category" : "Internet",
       "conflicts" : [
@@ -677,7 +677,7 @@
         "network" : true
       },
       "tier" : "A",
-      "version" : "2.1.0"
+      "version" : "2.1.1"
     },
     {
       "added" : "2026-08-09",
@@ -7515,11 +7515,11 @@
       "added" : "2026-07-30",
       "archive" : {
         "mirrors" : [
-          "https://juen.in/repo/nodeamiga/0.28.0/NodeAmiga.lha"
+          "https://juen.in/repo/nodeamiga/1.0.0/NodeAmiga.lha"
         ],
-        "sha256" : "ff049d6468b9482e639e33a770c277c7952ed0a57c86e5fd86c4bb23945187f0",
-        "sizeBytes" : 1051030,
-        "url" : "http://juen.in/repo/nodeamiga/0.28.0/NodeAmiga.lha"
+        "sha256" : "2b4f722d9d898bd4ac1216647a3ad047960cd5f8774db0ea282bc29ddb48fc02",
+        "sizeBytes" : 4375571,
+        "url" : "http://juen.in/repo/nodeamiga/1.0.0/NodeAmiga.lha"
       },
       "category" : "Development",
       "conflicts" : [
@@ -7541,7 +7541,7 @@
         "minKS" : "2.0"
       },
       "tier" : "A",
-      "version" : "0.28.0"
+      "version" : "1.0.0"
     },
     {
       "added" : "2026-07-27",
