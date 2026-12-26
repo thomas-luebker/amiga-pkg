@@ -650,12 +650,12 @@
       "added" : "2026-07-24",
       "archive" : {
         "mirrors" : [
-          "https://juen.in/repo/amelinium/2.1.1/Amelinium.lha",
+          "https://juen.in/repo/amelinium/2.1.2/Amelinium.lha",
           "http://aminet.net/comm/www/Amelinium.lha"
         ],
-        "sha256" : "1eccea8b3e08602f5f583cbaaafc61aec899ac54ab0dab022c155ac677ad22cc",
-        "sizeBytes" : 80279007,
-        "url" : "http://juen.in/repo/amelinium/2.1.1/Amelinium.lha"
+        "sha256" : "230365c5c5b39ea05520ce6c1fde7e4613f5743ddfdbc9874e3c4762f9edb1e9",
+        "sizeBytes" : 91555092,
+        "url" : "http://juen.in/repo/amelinium/2.1.2/Amelinium.lha"
       },
       "category" : "Internet",
       "conflicts" : [
@@ -677,7 +677,7 @@
         "network" : true
       },
       "tier" : "A",
-      "version" : "2.1.1"
+      "version" : "2.1.2"
     },
     {
       "added" : "2026-08-09",
@@ -1610,8 +1610,8 @@
           "http://us.aminet.net/misc/emu/AmiVms.lha",
           "http://se.aminet.net/misc/emu/AmiVms.lha"
         ],
-        "sha256" : "f05997e0759a2f377e477853c9a71c0804b76a5b0ab5f553f630a8931c55892c",
-        "sizeBytes" : 4159902,
+        "sha256" : "7b7efc7bad6ba4abda231f3ce74d531c0359f4af5535b10426509e5215e04c46",
+        "sizeBytes" : 4175827,
         "url" : "http://aminet.net/misc/emu/AmiVms.lha"
       },
       "category" : "Emulation",
