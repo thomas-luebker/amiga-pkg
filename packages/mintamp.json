@@ -5,8 +5,8 @@
       "http://us.aminet.net/mus/play/MintAMP.lha",
       "http://se.aminet.net/mus/play/MintAMP.lha"
     ],
-    "sha256": "2bc52623a8d178c53048556cf7bbc8615437ad3f949a104002ea982375032140",
-    "sizeBytes": 2973080,
+    "sha256": "0f3d467c8a1f6a30a4870458a7eccb757be3f9d1f2a90143ea827273b08b84d7",
+    "sizeBytes": 3045600,
     "url": "http://aminet.net/mus/play/MintAMP.lha"
   },
   "category": "Audio",
@@ -22,5 +22,5 @@
     "minKS": "3.1"
   },
   "tier": "A",
-  "version": "1.4.0"
+  "version": "1.4.3"
 }
