@@ -1,0 +1,74 @@
+{
+  "added": "2026-12-28",
+  "archive": {
+    "mirrors": [
+      "http://us.aminet.net/dev/lang/mruby.lha",
+      "http://se.aminet.net/dev/lang/mruby.lha"
+    ],
+    "sha256": "18fd54f7c03ace141f2c2468b22d20099bf89af7689a6b5e637135e6301446c5",
+    "sizeBytes": 1250868,
+    "url": "http://aminet.net/dev/lang/mruby.lha"
+  },
+  "category": "Development",
+  "conflicts": [],
+  "deps": [],
+  "description": "mruby 4.1.1, the lightweight Ruby: mruby, mirb and mrbc in C:, examples in Programs/mruby",
+  "id": "mruby",
+  "name": "mruby",
+  "provides": [],
+  "recipe": {
+    "ops": [
+      {
+        "dest": "C",
+        "op": "copyGlob",
+        "src": "mruby/mruby"
+      },
+      {
+        "dest": "C",
+        "op": "copyGlob",
+        "src": "mruby/mirb"
+      },
+      {
+        "dest": "C",
+        "op": "copyGlob",
+        "src": "mruby/mrbc"
+      },
+      {
+        "dest": "Programs/mruby/examples",
+        "op": "copyGlob",
+        "src": "mruby/examples/*"
+      },
+      {
+        "dest": "Programs/mruby",
+        "op": "copyGlob",
+        "src": "mruby/ReadMe.md"
+      },
+      {
+        "dest": "Programs/mruby",
+        "op": "copyGlob",
+        "src": "mruby/mruby.readme"
+      },
+      {
+        "dest": "Programs/mruby",
+        "op": "copyGlob",
+        "src": "mruby/LICENSE"
+      },
+      {
+        "depth": 0,
+        "op": "setExec",
+        "scope": "C"
+      }
+    ],
+    "recipeSchema": 1
+  },
+  "requiredCapabilities": [
+    "copy-glob-v1",
+    "set-exec-v1"
+  ],
+  "requirements": {
+    "minCPU": "68020",
+    "minKS": "3.0"
+  },
+  "tier": "A",
+  "version": "4.1.1-3"
+}
