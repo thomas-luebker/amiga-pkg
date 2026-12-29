@@ -650,12 +650,12 @@
       "added" : "2026-07-24",
       "archive" : {
         "mirrors" : [
-          "https://juen.in/repo/amelinium/2.1.5/Amelinium.lha",
+          "https://juen.in/repo/amelinium/2.1.6/Amelinium.lha",
           "http://aminet.net/comm/www/Amelinium.lha"
         ],
-        "sha256" : "5ee4285f812694847d83aa7b50f828a8ec297cf55c3dc09e1dbe5aa23769cbc1",
-        "sizeBytes" : 95802795,
-        "url" : "http://juen.in/repo/amelinium/2.1.5/Amelinium.lha"
+        "sha256" : "d1b735c35b79a07ac066a4ae0d0282f02325ff1072ff0813287b65df186f58a2",
+        "sizeBytes" : 104582650,
+        "url" : "http://juen.in/repo/amelinium/2.1.6/Amelinium.lha"
       },
       "category" : "Internet",
       "conflicts" : [
@@ -677,7 +677,7 @@
         "network" : true
       },
       "tier" : "A",
-      "version" : "2.1.5"
+      "version" : "2.1.6"
     },
     {
       "added" : "2026-08-09",
@@ -685,9 +685,9 @@
         "mirrors" : [
           "https://github.com/evil4dmin/ami2ha/releases/download/v0.4/ami2ha-0.4.lha"
         ],
-        "sha256" : "b9f97418d31e19c04fd2995cf8d3d4c4ea7d769659a8990a2c1e5e1107d01838",
-        "sizeBytes" : 126198,
-        "url" : "http://aminet.net/comm/tcp/ami2ha-0.4.lha"
+        "sha256" : "568584dba8cdc7421450b5c3413cc1fd5e2819242ac3dd9d75378259431fbcbd",
+        "sizeBytes" : 144930,
+        "url" : "http://aminet.net/comm/tcp/ami2ha-0.5.lha"
       },
       "category" : "Network",
       "conflicts" : [
@@ -743,7 +743,7 @@
         "network" : true
       },
       "tier" : "A",
-      "version" : "0.4"
+      "version" : "0.5"
     },
     {
       "added" : "2026-08-01",
@@ -4753,8 +4753,8 @@
         "mirrors" : [
 
         ],
-        "sha256" : "dcddb440a59ca41c6ca5f573ad83e968231b2e052697700f5a1798763b8c0baf",
-        "sizeBytes" : 2318240,
+        "sha256" : "15ba0a08f2e4c1d20a9cbc378c03588b961a9bc399ffd1bc5ef6202fe2153f63",
+        "sizeBytes" : 2320933,
         "url" : "http://aminet.net/util/libs/IconLib_46.4.lha"
       },
       "category" : "Libraries",
@@ -4849,7 +4849,7 @@
         "strip-junk-v1"
       ],
       "tier" : "A",
-      "version" : "46.4.605"
+      "version" : "46.4.607"
     },
     {
       "archive" : {

@@ -1,8 +1,8 @@
 {
   "archive": {
     "mirrors": [],
-    "sha256": "dcddb440a59ca41c6ca5f573ad83e968231b2e052697700f5a1798763b8c0baf",
-    "sizeBytes": 2318240,
+    "sha256": "15ba0a08f2e4c1d20a9cbc378c03588b961a9bc399ffd1bc5ef6202fe2153f63",
+    "sizeBytes": 2320933,
     "url": "http://aminet.net/util/libs/IconLib_46.4.lha"
   },
   "category": "Libraries",
@@ -89,5 +89,5 @@
     "strip-junk-v1"
   ],
   "tier": "A",
-  "version": "46.4.605"
+  "version": "46.4.607"
 }

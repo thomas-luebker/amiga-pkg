@@ -4,9 +4,9 @@
     "mirrors": [
       "https://github.com/evil4dmin/ami2ha/releases/download/v0.4/ami2ha-0.4.lha"
     ],
-    "sha256": "b9f97418d31e19c04fd2995cf8d3d4c4ea7d769659a8990a2c1e5e1107d01838",
-    "sizeBytes": 126198,
-    "url": "http://aminet.net/comm/tcp/ami2ha-0.4.lha"
+    "sha256": "568584dba8cdc7421450b5c3413cc1fd5e2819242ac3dd9d75378259431fbcbd",
+    "sizeBytes": 144930,
+    "url": "http://aminet.net/comm/tcp/ami2ha-0.5.lha"
   },
   "category": "Network",
   "conflicts": [],
@@ -58,5 +58,5 @@
     "network": true
   },
   "tier": "A",
-  "version": "0.4"
+  "version": "0.5"
 }
