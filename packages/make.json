@@ -5,8 +5,8 @@
       "http://us.aminet.net/misc/emu/make.lha",
       "http://se.aminet.net/misc/emu/make.lha"
     ],
-    "sha256": "f102a8d29c84459c1ca98fe77eb817da4aa6ae6376f7e8eb6a363dbcdfabcb23",
-    "sizeBytes": 236029,
+    "sha256": "0fe4035af36cccae82d640ace0c1e29365f299d7c293b3774921f248bd217f7b",
+    "sizeBytes": 244170,
     "url": "http://aminet.net/misc/emu/make.lha"
   },
   "category": "Emulation",
@@ -21,5 +21,5 @@
     "minKS": "2.04"
   },
   "tier": "A",
-  "version": "3.06"
+  "version": "3.08"
 }
