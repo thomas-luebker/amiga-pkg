@@ -650,12 +650,12 @@
       "added" : "2026-07-24",
       "archive" : {
         "mirrors" : [
-          "https://juen.in/repo/amelinium/2.2.1/Amelinium.lha",
+          "https://juen.in/repo/amelinium/2.2.2/Amelinium.lha",
           "http://aminet.net/comm/www/Amelinium.lha"
         ],
-        "sha256" : "ec7ed7ac6a7875554579114d94d9ad53ab30c614ffccad6d5dca0e9ed917446c",
-        "sizeBytes" : 109639838,
-        "url" : "http://juen.in/repo/amelinium/2.2.1/Amelinium.lha"
+        "sha256" : "b1ce0dd37042a2c9f1d3fe409c9693614395f8dc14183f38e96c2c0118dbb8c7",
+        "sizeBytes" : 110447868,
+        "url" : "http://juen.in/repo/amelinium/2.2.2/Amelinium.lha"
       },
       "category" : "Internet",
       "conflicts" : [
@@ -677,7 +677,7 @@
         "network" : true
       },
       "tier" : "A",
-      "version" : "2.2.1"
+      "version" : "2.2.2"
     },
     {
       "added" : "2026-08-09",
@@ -3588,12 +3588,12 @@
       "added" : "2026-07-27",
       "archive" : {
         "mirrors" : [
-          "http://us.aminet.net/disk/misc/fat95.v20261229.lha",
-          "http://se.aminet.net/disk/misc/fat95.v20261229.lha"
+          "http://us.aminet.net/disk/misc/fat95.v20270101.lha",
+          "http://se.aminet.net/disk/misc/fat95.v20270101.lha"
         ],
-        "sha256" : "0e30ba665495a0015329d025de16ba8998a03a12cbb2bb6e2f5f8bb847849bf0",
-        "sizeBytes" : 375863,
-        "url" : "http://aminet.net/disk/misc/fat95.v20261229.lha"
+        "sha256" : "ff19feaf0999d12fe85917671f5025b4641674ea987ec9b47fc50377b7cf2d75",
+        "sizeBytes" : 446815,
+        "url" : "http://aminet.net/disk/misc/fat95.v20270101.lha"
       },
       "category" : "System",
       "conflicts" : [
@@ -3615,7 +3615,7 @@
         "minKS" : "2.04"
       },
       "tier" : "A",
-      "version" : "20261229"
+      "version" : "20270101"
     },
     {
       "added" : "2026-07-27",
@@ -6588,8 +6588,8 @@
           "http://us.aminet.net/misc/emu/make.lha",
           "http://se.aminet.net/misc/emu/make.lha"
         ],
-        "sha256" : "0fe4035af36cccae82d640ace0c1e29365f299d7c293b3774921f248bd217f7b",
-        "sizeBytes" : 244170,
+        "sha256" : "bc672dbf5e9d50bee892e39d3bd337908ceacd79b95e4d851e12a8a36abba00f",
+        "sizeBytes" : 245024,
         "url" : "http://aminet.net/misc/emu/make.lha"
       },
       "category" : "Emulation",
@@ -6612,7 +6612,7 @@
         "minKS" : "2.04"
       },
       "tier" : "A",
-      "version" : "3.08"
+      "version" : "3.11"
     },
     {
       "added" : "2026-07-27",
